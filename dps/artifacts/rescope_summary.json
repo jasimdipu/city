@@ -1,0 +1,20 @@
+{
+  "total_rows": 28429,
+  "positives_has_dps": 4911,
+  "positives_rate": 0.1727461395054346,
+  "feature_count_after_encoding": 45,
+  "numeric_features_used": [
+    "AGE",
+    "AVG_LOC_TRAN_DATE_BAL_CUM",
+    "AVG_DEBIT_AMOUNT_PER_MONTH",
+    "AVG_CREDIT_AMOUNT_PER_MONTH",
+    "AVG_DEBIT_COUNT_PER_MONTH",
+    "AVG_CREDIT_COUNT_PER_MONTH",
+    "DEBIT_CREDIT_RATIO"
+  ],
+  "categorical_features_used": [
+    "GENDER",
+    "MARITAL_STATUS",
+    "OCCUPATION"
+  ]
+}
